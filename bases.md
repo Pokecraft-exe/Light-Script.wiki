@@ -8,7 +8,7 @@ LS comments are like python's
 print("hello world") # this prints "hello world" on the screen
 ```
 
-```
+```python
 print("hello#world") # error because  'world")' is interpreted like a comment
 ```
 
