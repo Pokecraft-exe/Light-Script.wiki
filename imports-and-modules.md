@@ -4,6 +4,7 @@ The LS language can import a module everywhere in the code **BUT** if you want t
 
 ```batch
 import html
+%Var%
 html.getTagByID("ID")["property"] = "new value"
 ```
 
