@@ -60,6 +60,16 @@ def start():
 end def
 ```
 
+### get the command line arguments
+
+to get the command line arguments, you need to put a parameter in start()
+
+```python
+def start(%args%):
+  print(%args%) # [interpreter path, args...]
+end def
+```
+
 ## errors
 
 a function not found error doesn't stop the program. it continues running.
