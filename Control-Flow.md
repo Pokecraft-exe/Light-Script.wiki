@@ -11,6 +11,7 @@ $1$ = 1 == 1 # this creates a condition
 A condition is not frozen. if a value changes the state of the condition will change.
 
 Note: you can redefine a condition
+Note: don't name a condition '!' or with any '!' inside its name.
 
 Warning: 
 
@@ -32,12 +33,12 @@ Note: you can use the condition everywhere in the code. just make sure to define
 
 ## else
 
-the 'else' condition is $condition name$F (F for false). it will execute the following function only if the condition is false
+the 'else' condition is $!condition name$. it will execute the following function only if the condition is false
 
 ```python
 $1$ = 1 == 1 # always true
 $1$ print("true") # true
-$1$F print("false") #as $1$ is true, this line will not be executed
+$!1$ print("false") #as $1$ is true, this line will not be executed
 ```
 ## elif
 
@@ -45,5 +46,5 @@ $1$F print("false") #as $1$ is true, this line will not be executed
 $1$ = %var1% == 1
 $2$ = %var% == 2
 $1$ print("true") # if %var1% == 1:
-$1$F $2$ print("false")  # else if %var% == 2:
+$!1$ $2$ print("false")  # else if %var% == 2:
 ```
