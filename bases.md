@@ -2,7 +2,7 @@
 
 ## comments
 
-LS comments are like python's
+LSpt comments are like python's
 
 ```python
 print("hello world") # this prints "hello world" on the screen
