@@ -14,4 +14,5 @@
 [├───use condition](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#use-a-condition)<br/>
 [├───else](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#else)<br/>
 [├───elif](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#elif)<br/>
-[└───label and goto](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#label-goto)<br/>
+[├───label and goto](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#label-goto)<br/>
+[└───while](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#while)<br/>
