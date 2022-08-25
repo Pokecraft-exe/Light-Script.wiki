@@ -71,7 +71,7 @@ will print '1' forever.
 
 the `while` loop is defined like this:
 
-```
+```python
 %i% = 0
 $while$ = %i% != 3
 label("while")
