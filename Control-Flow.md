@@ -48,3 +48,21 @@ $2$ = %var% == 2
 $1$ print("true") # if %var1% == 1:
 $!1$ $2$ print("false")  # else if %var% == 2:
 ```
+
+## label-goto
+
+a label is a line that you can jump to
+
+```python
+label("name")
+```
+
+to jump to this label you need to call the `goto()` function
+
+```python
+label("1")
+print(1)
+goto("1")
+```
+
+will print '1' forever.
