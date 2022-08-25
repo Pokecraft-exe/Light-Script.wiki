@@ -13,13 +13,6 @@ A condition is not frozen. if a value changes the state of the condition will ch
 Note: you can redefine a condition<br/>
 Note: don't name a condition '!' or with any '!' inside its name.
 
-Warning: 
-
-```python
-$1$ = 1 == 1
-$1$ $2$ = 2 == 2 #error
-```
-
 ## use a condition
 
 To use the created condition you need to put `$condition name$` behind the function. it will be executed only if the condition is true
