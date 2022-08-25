@@ -22,7 +22,7 @@ $1$ $2$ = 2 == 2 #error
 
 ## use a condition
 
-To use the created condition you need to put $condition name$ behind the function. it will be executed only if the condition is true
+To use the created condition you need to put `$condition name$` behind the function. it will be executed only if the condition is true
 
 ```python
 $1$ = 1 == 1 # always true
@@ -33,7 +33,7 @@ Note: you can use the condition everywhere in the code. just make sure to define
 
 ## else
 
-the 'else' condition is $!condition name$. it will execute the following function only if the condition is false
+the 'else' condition is `$!condition name$`. it will execute the following function only if the condition is false
 
 ```python
 $1$ = 1 == 1 # always true
