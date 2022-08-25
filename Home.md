@@ -10,7 +10,7 @@
 [├───parameters](https://github.com/Pokecraft-exe/Light-Script/wiki/functions#parameters)<br/>
 [└───errors](https://github.com/Pokecraft-exe/Light-Script/wiki/functions#errors)<br/>
 [control flow](https://github.com/Pokecraft-exe/Light-Script/wiki/functions)<br/>
-[├───define condition](https://github.com/Pokecraft-exe/Light-Script/wiki/control-flow#define-condition)<br/>
-[├───use condition](https://github.com/Pokecraft-exe/Light-Script/wiki/control-flow#use_condition)<br/>
+[├───create a condition](https://github.com/Pokecraft-exe/Light-Script/wiki/control-flow#create-a-condition)<br/>
+[├───use condition](https://github.com/Pokecraft-exe/Light-Script/wiki/control-flow#use-a-condition)<br/>
 [├───else](https://github.com/Pokecraft-exe/Light-Script/wiki/control-flow#else)<br/>
 [└───elif](https://github.com/Pokecraft-exe/Light-Script/wiki/control-flow#elif)<br/>
