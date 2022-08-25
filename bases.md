@@ -16,7 +16,7 @@ print("hello#world") # error because  'world")' is interpreted like a comment
 
 ### defining a variable
 
-a LS variable is %name%.
+a LSpt variable is `%name%`.
 
 ```bat
 %variable% = 4
@@ -24,7 +24,7 @@ a LS variable is %name%.
 
 ### lists
 
-a LS list is like python's
+a LSpt list is like python's
 
 ```bat
 %variable% = ["hello", 1]
