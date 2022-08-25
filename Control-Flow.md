@@ -1,0 +1,49 @@
+# Control Flow
+
+## create a condition
+
+A condition in light script is first, define and then used
+
+```python
+$1$ = 1 == 1 # this creates a condition
+```
+
+A condition is not frozen. if a value changes the state of the condition will change.
+
+Note: you can redefine a condition
+
+Warning: 
+
+```python
+$1$ = 1 == 1
+$1$ $2$ = 2 == 2 #error
+```
+
+## use a condition
+
+To use the created condition you need to put $condition name$ behind the function. it will be executed only if the condition is true
+
+```python
+$1$ = 1 == 1 # always true
+$1$ print("true") # will print "true" if the condition $1$ is true (here it is)
+```
+
+Note: you can use the condition everywhere in the code. just make sure to define if before you use it
+
+## else
+
+the 'else' condition is $condition name$F (F for false). it will execute the following function only if the condition is false
+
+```python
+$1$ = 1 == 1 # always true
+$1$ print("true") # true
+$1$F print("false") #as $1$ is true, this line will not be executed
+```
+## elif
+
+```python
+$1$ = %var1% == 1
+$2$ = %var% == 2
+$1$ print("true") # if %var1% == 1:
+$1$F $2$ print("false")  # else if %var% == 2:
+```
