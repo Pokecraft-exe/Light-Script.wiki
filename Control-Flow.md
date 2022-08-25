@@ -66,3 +66,17 @@ goto("1")
 ```
 
 will print '1' forever.
+
+## while
+
+the `while` loop is defined like this:
+
+```
+%i% = 0
+$while$ = %i% != 3
+label("while")
+$while$ print(%i%)
+$while$ %i% = %i% + i
+$while$ goto("while")
+print("while end")
+```
