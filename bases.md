@@ -8,10 +8,6 @@ LSpt comments are like python's
 print("hello world") # this prints "hello world" on the screen
 ```
 
-```python
-print("hello#world") # error because  'world")' is interpreted like a comment
-```
-
 ## variables
 
 ### defining a variable
@@ -28,6 +24,14 @@ a LSpt list is like python's
 
 ```bat
 %variable% = ["hello", 1]
+```
+
+to access a list element you neet to put [index] after variable
+
+```python
+%list% = ["hello", 1]
+print(%list%[1]) # 1
+print(%list%[0]) # "hello"
 ```
 
 **Warning: ** no list into list into list ex: `[[0, 3, [5, 6]], 0, 3]`
