@@ -70,6 +70,16 @@ def start(%args%):
 end def
 ```
 
+### file gesture
+
+`os.file.read("test.txt")` <br/>
+or <br/>
+`read("test.txt")`
+
+`os.file.write("test.txt", "path")` <br/>
+or <br/>
+`write("test.txt", "path")`
+
 ## errors
 
 a function not found error doesn't stop the program. it continues running.
