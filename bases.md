@@ -14,7 +14,7 @@ print("hello world") # this prints "hello world" on the screen
 
 a LSpt variable is `%name%`.
 
-```bat
+```python
 %variable% = 4
 ```
 
@@ -22,16 +22,23 @@ a LSpt variable is `%name%`.
 
 a LSpt list is like python's
 
-```bat
+```python
 %variable% = ["hello", 1]
 ```
 
-to access a list element you neet to put [index] after variable
+to access a list element you need to put [index] after variable
 
 ```python
 %list% = ["hello", 1]
 print(%list%[1]) # 1
 print(%list%[0]) # "hello"
+```
+
+you can get the length of a list by the function len()
+
+```python
+%list% = [1, 3.5, foo(), "6"]
+print(len(%list%)) # 4
 ```
 
 **Warning: ** no list into list into list ex: `[[0, 3, [5, 6]], 0, 3]`
