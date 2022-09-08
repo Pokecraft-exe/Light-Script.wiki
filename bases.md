@@ -38,7 +38,7 @@ print(%list%[0]) # "hello"
 
 ### types
 
-```bat
+```python
   %variable% = 1 + 1 # integer (int)
   print(%variable%) # 2
   %variable2% = %variable% # %variable2% = %variable% = 2
