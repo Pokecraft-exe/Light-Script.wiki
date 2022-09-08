@@ -65,5 +65,5 @@ print(%list%[0]) # "hello"
 # same with **, *, +, -, /, % operators
 ```
 
-Next: https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow <br/>
+Next: https://github.com/Pokecraft-exe/Light-Script/wiki/functions <br/>
 Previous: https://github.com/Pokecraft-exe/Light-Script/wiki/home
