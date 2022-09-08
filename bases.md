@@ -50,3 +50,17 @@ print(%list%[0]) # "hello"
   %variable5% = 0.4 # float
   print(%variable5%) # 0.4
 ```
+
+### operators
+
+```python
+%i% = 2
+%i% **= 2 # 2 power 2 = 4
+%i% *= 2 # 4 * 2 = 8
+%i% += 2 # 8 + 2 = 10
+%i% -= 2 # 10 - 2 = 8
+%i% /= 2 # 8 / 2 = 4.0
+%i% %= 2 # 4 % 2 = 0
+
+# same with **, *, +, -, /, % operators
+```
