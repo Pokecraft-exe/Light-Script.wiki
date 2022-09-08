@@ -77,3 +77,6 @@ a function not found error doesn't stop the program. it continues running.
 a not enough parameters for function... error stop the program.
 
 a too many parameters for function... error doesn't stop the program.
+
+Next: https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow <br/>
+Previous: https://github.com/Pokecraft-exe/Light-Script/wiki/bases
