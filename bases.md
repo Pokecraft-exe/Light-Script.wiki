@@ -60,7 +60,7 @@ print(len(%list%)) # 4
 
 ### type convertion
 
-```python
+```C++
   %convert% = 1
   float %convert% = %convert% # int -> float
   int %convert% = %convert% # float -> int
