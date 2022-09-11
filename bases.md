@@ -58,6 +58,29 @@ print(len(%list%)) # 4
   print(%variable5%) # 0.4
 ```
 
+### type convertion
+
+```python
+  %convert% = 1
+  float %convert% = %convert% # int -> float
+  int %convert% = %convert% # float -> int
+  str %convert% = %convert% # int -> string
+  int %convert% = %convert% # string -> int
+  bin %convert% = %convert% # int -> binary (string)
+  int %convert% = 1  # binary (string) -> int
+  hex %convert% = %convert% # int -> hexadecimal (string)
+  type(%convert%) # print the actual type of the parameters
+  lstype(%convert%) # print the LS type of the parameters
+```
+
+```python
+# int   -> str, float, bin, hex
+# float -> str
+# str   -> int, float
+# bin   -> int
+# hex   -> int
+```
+
 ### operators
 
 ```python
