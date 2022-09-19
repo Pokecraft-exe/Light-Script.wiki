@@ -4,6 +4,8 @@ LSpt comments are like python's
 
 ```python
 print("hello world") # this prints "hello world" on the screen
+print("line1");print("line2") # this will be executed as two different lines
+# print("this line will never be executed")
 ```
 
 # Variables
