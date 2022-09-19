@@ -1,6 +1,6 @@
 # Bases
 
-## comments
+## Comments
 
 LSpt comments are like python's
 
@@ -8,25 +8,25 @@ LSpt comments are like python's
 print("hello world") # this prints "hello world" on the screen
 ```
 
-## variables
+## Variables
 
-### defining a variable
+### Defining a variable
 
-a LSpt variable is `%name%`.
+A LSpt variable is `%name%`.
 
 ```python
 %variable% = 4
 ```
 
-### lists
+### Lists
 
-a LSpt list is like python's
+A LSpt list is like python's
 
 ```python
 %variable% = ["hello", 1]
 ```
 
-to access a list element you need to put [index] after variable
+To access a list element you need to put [index] after variable
 
 ```python
 %list% = ["hello", 1]
@@ -34,7 +34,7 @@ print(%list%[1]) # 1
 print(%list%[0]) # "hello"
 ```
 
-you can get the length of a list by the function len()
+You can get the length of a list by the function len()
 
 ```python
 %list% = [1, 3.5, foo(), "6"]
@@ -43,7 +43,7 @@ print(len(%list%)) # 4
 
 **Warning: ** no list into list into list ex: `[[0, 3, [5, 6]], 0, 3]`
 
-### types
+### Types
 
 ```python
   %variable% = 1 + 1 # integer (int)
@@ -58,7 +58,7 @@ print(len(%list%)) # 4
   print(%variable5%) # 0.4
 ```
 
-### type convertion
+### Type convertion
 
 ```python
   %convert% = 1
@@ -81,7 +81,7 @@ print(len(%list%)) # 4
 # hex   -> int
 ```
 
-### operators
+### Operators
 
 ```python
 %i% = 2
@@ -92,7 +92,7 @@ print(len(%list%)) # 4
 %i% /= 2 # 8 / 2 = 4.0
 %i% %= 2 # 4 % 2 = 0
 
-# same with **, *, +, -, /, % operators
+# Same with **, *, +, -, /, % operators
 ```
 
 Next: https://github.com/Pokecraft-exe/Light-Script/wiki/functions <br/>
