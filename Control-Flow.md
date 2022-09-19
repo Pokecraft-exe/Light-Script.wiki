@@ -1,6 +1,4 @@
-# Control Flow
-
-## Create a condition
+# Create a condition
 
 A condition in light script is first, define and then used.
 
@@ -13,7 +11,7 @@ A condition is not frozen. If a value changes the state of the condition will ch
 Note: you can redefine a condition.<br/>
 Note: don't name a condition '!' or with any '!' inside its name.
 
-## Use a condition
+# Use a condition
 
 To use the created condition you need to put `$condition name$` behind the function. It will be executed only if the condition is true.
 
@@ -24,7 +22,7 @@ $1$ print("true") # will print "true" if the condition $1$ is true (here it is)
 
 Note: you can use the condition everywhere in the code. Just make sure to define if before you use it.
 
-## Else
+# Else
 
 The 'else' condition is `$!condition name$`. It will execute the following function only if the condition is false.
 
@@ -33,7 +31,7 @@ $1$ = 1 == 1 # always true
 $1$ print("true") # true
 $!1$ print("false") #as $1$ is true, this line will not be executed
 ```
-## Elif
+# Elif
 
 ```python
 $1$ = %var1% == 1
@@ -42,7 +40,7 @@ $1$ print("true") # if %var1% == 1:
 $!1$ $2$ print("false")  # else if %var% == 2:
 ```
 
-## label-goto
+# label-goto
 
 A label is a line that you can jump to.
 
@@ -60,7 +58,7 @@ goto("1")
 
 Will print '1' forever.
 
-## While
+# While
 
 The `while` loop is defined like this:
 
