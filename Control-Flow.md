@@ -10,7 +10,7 @@ $1$ = 1 == 1 # This creates a condition
 
 A condition is not frozen. If a value changes the state of the condition will change.
 
-Note: you can redefine a condition<br/>
+Note: you can redefine a condition.<br/>
 Note: don't name a condition '!' or with any '!' inside its name.
 
 ## Use a condition
