@@ -1,8 +1,8 @@
 # Functions
 
-## start function
+## Start function
 
-the start function is called "start()" the program will start at this function. if it does not appear, the program won't run
+The start function is called "start()" the program will start at this function. If it does not appear, the program won't run.
 
 ```python
 def start(): # define the beginning of the function
@@ -10,9 +10,9 @@ def start(): # define the beginning of the function
 end def # define the end of the function
 ```
 
-## return
+## Return
 
-a function can return a value. you can store it in a variable
+A function can return a value. you can store it in a variable.
 
 ```python
 def returntest():
@@ -24,15 +24,15 @@ def start():
   print(%variable%) # 3
 end def
 ```
-## parameters
+## Parameters
 
-return() and print() are some functions that takes arguments or parameters.
+Return() and print() are some functions that takes arguments or parameters.
 
-return() is a function that will say to the program that the currently called function needs to return a value.
+Return() is a function that will say to the program that the currently called function needs to return a value.
 
-unlike python, return() is a function, not a keyword.
+Unlike python, return() is a function, not a keyword.
 
-to make a function with parameters, you need to put the name of the variable inside the parenthesis:
+To make a function with parameters, you need to put the name of the variable inside the parenthesis:
 ```python
 def start():
   print(returntest(3)) # will print 3 and print the result of the function returntest(3) (it's 3 ;) )
@@ -44,7 +44,7 @@ def returntest(%var%):
 end def
 ```
 
-here the code works even if the function is defined after calling it, unlike imports
+Here the code works even if the function is defined after calling it, unlike imports.
 
 **Warning !**: parameters are defined as global variables don't use a parameter name that can erase an existing variable !!
 
@@ -60,9 +60,9 @@ def start():
 end def
 ```
 
-### get the command line arguments
+### Get the command line arguments
 
-to get the command line arguments, you need to put a parameter in start()
+To get the command line arguments, you need to put a parameter in start().
 
 ```python
 def start(%args%):
@@ -70,7 +70,7 @@ def start(%args%):
 end def
 ```
 
-### file gesture
+### File gesture
 
 `os.file.read("test.txt")` <br/>
 or <br/>
@@ -80,13 +80,13 @@ or <br/>
 or <br/>
 `write("test.txt", "path")`
 
-## errors
+## Errors
 
-a function not found error doesn't stop the program. it continues running.
+A function not found error doesn't stop the program. it continues running.
 
-a not enough parameters for function... error stop the program.
+A not enough parameters for function... error stop the program.
 
-a too many parameters for function... error doesn't stop the program.
+A too many parameters for function... error doesn't stop the program.
 
 Next: https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow <br/>
 Previous: https://github.com/Pokecraft-exe/Light-Script/wiki/bases
