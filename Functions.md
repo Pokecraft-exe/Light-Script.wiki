@@ -1,6 +1,4 @@
-# Functions
-
-## Start function
+# Start function
 
 The start function is called "start()" the program will start at this function. If it does not appear, the program won't run.
 
@@ -10,7 +8,7 @@ def start(): # define the beginning of the function
 end def # define the end of the function
 ```
 
-## Return
+# Return
 
 A function can return a value. you can store it in a variable.
 
@@ -24,7 +22,7 @@ def start():
   print(%variable%) # 3
 end def
 ```
-## Parameters
+# Parameters
 
 Return() and print() are some functions that takes arguments or parameters.
 
@@ -60,7 +58,7 @@ def start():
 end def
 ```
 
-### Get the command line arguments
+## Get the command line arguments
 
 To get the command line arguments, you need to put a parameter in start().
 
@@ -70,7 +68,7 @@ def start(%args%):
 end def
 ```
 
-### File gesture
+## File gesture
 
 `os.file.read("test.txt")` <br/>
 or <br/>
@@ -80,7 +78,7 @@ or <br/>
 or <br/>
 `write("test.txt", "path")`
 
-## Errors
+# Errors
 
 A function not found error doesn't stop the program. it continues running.
 
