@@ -16,3 +16,4 @@
 [├───elif](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#elif)<br/>
 [├───label and goto](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#label-goto)<br/>
 [└───while](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#while)<br/>
+[pointers](https://github.com/Pokecraft-exe/Light-Script/wiki/pointers)<br/>
