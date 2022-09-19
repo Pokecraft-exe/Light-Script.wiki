@@ -1,6 +1,4 @@
-# Bases
-
-## Comments
+# Comments
 
 LSpt comments are like python's
 
@@ -8,9 +6,9 @@ LSpt comments are like python's
 print("hello world") # this prints "hello world" on the screen
 ```
 
-## Variables
+# Variables
 
-### Defining a variable
+## Defining a variable
 
 A LSpt variable is `%name%`.
 
@@ -18,7 +16,7 @@ A LSpt variable is `%name%`.
 %variable% = 4
 ```
 
-### Lists
+## Lists
 
 A LSpt list is like python's
 
@@ -43,7 +41,7 @@ print(len(%list%)) # 4
 
 **Warning: ** no list into list into list ex: `[[0, 3, [5, 6]], 0, 3]`
 
-### Types
+## Types
 
 ```python
   %variable% = 1 + 1 # integer (int)
@@ -58,7 +56,7 @@ print(len(%list%)) # 4
   print(%variable5%) # 0.4
 ```
 
-### Type convertion
+## Type convertion
 
 ```python
   %convert% = 1
@@ -81,7 +79,7 @@ print(len(%list%)) # 4
 # hex   -> int
 ```
 
-### Operators
+## Operators
 
 ```python
 %i% = 2
