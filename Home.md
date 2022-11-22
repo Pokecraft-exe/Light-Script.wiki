@@ -34,4 +34,4 @@ Main features :
 
 ▪ Repport bugs on the ["Issues"](https://github.com/Pokecraft-exe/Light-Script/issues) page.
 
-▪ Or ask in our [Discord Server.]()
+▪ Or ask in our [Discord Server.](https://discord.com/invite/RhsJ35rd3E)
