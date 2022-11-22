@@ -1,7 +1,9 @@
 # LScript Wiki
 ## What is LS (Light Script) language ?
-> Light script can help their users to the website making, with a language more clearer and easier to use.
-</br>
+**Light script can help their users to the website making, with a language more clearer and easier to use.**
+
+***
+
 
 Main features : </br>
 
