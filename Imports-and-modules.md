@@ -1,15 +1,17 @@
-The LSpt language can import a module everywhere in the code **BUT** if you want to use a function that is in the module, you need to import it before you use it's functions.
+The LScript can import a module anywhere in your code file.
+⚠ Warning : if you want to use a function that is in the module, you need to import it before use it.
+</br>
+</br>
+✅ Correct syntax
 
-```batch
+```python
 import html
 html.getTagByID("ID")["property"] = "new value"
 ```
+</br>
+❌ Incorrect syntax
 
-OK
-
-```batch
+```python
 html.getTagByID("ID")["property"] = "new value"
 import html
 ```
-
-Error
