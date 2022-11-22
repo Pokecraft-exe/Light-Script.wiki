@@ -16,7 +16,7 @@ Main features : </br>
 </br>
 # Getting started
 
-### Some tips are available below before get started :
+**Some tips are available below before get started :**
 </br>
 
 ▪ [Issues and modules](https://github.com/Pokecraft-exe/Light-Script/wiki/imports-and-modules)
@@ -31,7 +31,7 @@ Main features : </br>
 </br>
 </br>
 # Getting help
-### If you have some issues, here’s some tabs that might help you :
+**If you have some issues, here’s some tabs that might help you :**
 </br>
 
 ▪ Repport bugs on the ["Issues"](https://github.com/Pokecraft-exe/Light-Script/issues) page.
