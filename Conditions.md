@@ -1,4 +1,3 @@
-# Conditions
 # Create a condition
 
 A condition in light script is first, define and then used.
