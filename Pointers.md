@@ -1,8 +1,6 @@
-# Pointers
+# Define a pointer
 
-## Defining a pointer
-
-To define a pointer, you need the `->` operator:
+To define a pointer, you must use the `->` operator in your code :
 
 ```python
 %int% = 1
@@ -10,9 +8,10 @@ To define a pointer, you need the `->` operator:
 %int% -> %pointer% # correct
 ```
 
-## Modifying the pointed variable:
+# ****Modifying the pointed variable****
 
-to modify a pointer you need to use the `->` operator again: 
+
+To modify a pointer, you must use the `->` operator again :
 
 ```python
 4 -> %pointer%
