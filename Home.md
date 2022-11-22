@@ -1,19 +1,37 @@
-# Welcome to the Light-Script wiki!
+# LScript Wiki
+# What is LS (Light Script) language ?
+### Light script can help their users to the website making, with a language more clearer and easier to use.
+</br>
 
-[imports and modules](https://github.com/Pokecraft-exe/Light-Script/wiki/imports-and-modules)<br/>
-[bases](https://github.com/Pokecraft-exe/Light-Script/wiki/bases)<br/>
-[├───comments](https://github.com/Pokecraft-exe/Light-Script/wiki/bases#comments)<br/>
-[└───variables](https://github.com/Pokecraft-exe/Light-Script/wiki/bases#variables)<br/>
-[functions](https://github.com/Pokecraft-exe/Light-Script/wiki/functions)<br/>
-[├───start function](https://github.com/Pokecraft-exe/Light-Script/wiki/functions#start-function)<br/>
-[├───return](https://github.com/Pokecraft-exe/Light-Script/wiki/functions#return)<br/>
-[├───parameters](https://github.com/Pokecraft-exe/Light-Script/wiki/functions#parameters)<br/>
-[└───errors](https://github.com/Pokecraft-exe/Light-Script/wiki/functions#errors)<br/>
-[control flow](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow)<br/>
-[├───create a condition](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#create-a-condition)<br/>
-[├───use condition](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#use-a-condition)<br/>
-[├───else](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#else)<br/>
-[├───elif](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#elif)<br/>
-[├───label and goto](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#label-goto)<br/>
-[└───while](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow#while)<br/>
-[pointers](https://github.com/Pokecraft-exe/Light-Script/wiki/pointers)<br/>
+Main features :
+
+• Modulability of the conditions
+
+• The asynchronicity of functions nativly taken
+
+• And more…
+</br>
+</br>
+# Getting started
+
+### Some tips are available below before get started :
+</br>
+
+▪ [Issues and modules](https://github.com/Pokecraft-exe/Light-Script/wiki/imports-and-modules)
+
+▪ [Bases](https://github.com/Pokecraft-exe/Light-Script/wiki/bases)
+
+▪ [Functions](https://github.com/Pokecraft-exe/Light-Script/wiki/functions)
+
+▪ [Conditions](https://github.com/Pokecraft-exe/Light-Script/wiki/Control-Flow)
+
+▪ [Pointers](https://github.com/Pokecraft-exe/Light-Script/wiki/pointers)
+</br>
+</br>
+# Getting help
+### If you have some issues, here’s some tabs that might help you :
+</br>
+
+▪ Repport bugs on the ["Issues"](https://github.com/Pokecraft-exe/Light-Script/issues) page.
+
+▪ Or ask in our [Discord Server.]()
