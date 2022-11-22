@@ -1,15 +1,15 @@
 # LScript Wiki
-# What is LS (Light Script) language ?
-### Light script can help their users to the website making, with a language more clearer and easier to use.
+## What is LS (Light Script) language ?
+> Light script can help their users to the website making, with a language more clearer and easier to use.
 </br>
 
-Main features :
+Main features : </br>
 
-• Modulability of the conditions
+▪ Modulability of the conditions </br>
 
-• The asynchronicity of functions nativly taken
+▪ The asynchronicity of functions nativly taken </br>
 
-• And more…
+▪ And more…
 </br>
 </br>
 # Getting started
