@@ -74,3 +74,17 @@ $while$ %i% = %i% + i
 $while$ goto("while")
 print("while end")
 ```
+
+# “****Do-while” condition****
+
+The `do-while` loop is defined like this :
+
+```python
+%i% = 0
+$while$ = %i% != 3
+label("while")
+print(%i%)
+%i% = %i% + i
+$while$ goto("while")
+print("do-while end")
+```
