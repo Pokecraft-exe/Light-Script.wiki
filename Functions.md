@@ -32,7 +32,7 @@ end def
 
 ```python
 def start():
-  print(returntest(3)) # will print 3 and print the result of the function returntest(3) (it's 3 ;) )
+  print(returntest(3)) # will print 3 because it prints the result of the function returntest(3) (it's 3 ;) )
 end def
 
 def returntest(%var%):
