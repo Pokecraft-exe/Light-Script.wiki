@@ -81,7 +81,6 @@ bin %convert% = %convert% # int -> binary (string)
 int %convert% = 1  # binary (string) -> int  
 hex %convert% = %convert% # int -> hexadecimal (string)  
 type(%convert%) # print the actual type of the parameters  
-lstype(%convert%) # print the LS type of the parameters
 ```
 
 ```python
