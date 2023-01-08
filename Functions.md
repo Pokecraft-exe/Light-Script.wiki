@@ -45,7 +45,7 @@ The code works even if the function is defined after calling it, unlike imports.
 
 > ⚠ **Warning** : parameters are defined as global variables don't use a parameter name that can erase an existing variable !!
 
-> fixed ;)
+> ✅ fixed ;)
 
 ```python
 def start():
