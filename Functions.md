@@ -45,15 +45,17 @@ The code works even if the function is defined after calling it, unlike imports.
 
 > ⚠ **Warning** : parameters are defined as global variables don't use a parameter name that can erase an existing variable !!
 
-```python
-def test(%var%):
-  print(%var%)
-end def
+> fixed ;)
 
+```python
 def start():
   %var% = input("enter name:") # wait for the user to enter something in the console
   test(3) # replace the value of %var% by 3
   print(%var%) # 3
+end def
+
+def test(%var%):
+  print(%var%)
 end def
 ```
 
