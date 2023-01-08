@@ -70,6 +70,14 @@ def start(%args%):
 end def
 ```
 
+To access to the command-line arguments you can set the parameter as global (works for any function):
+
+```python
+def start(global %args%):
+  print(%args%) # [interpreter path, args...]
+end def
+```
+
 ## **File gesture**
 ---
 `os.file.read("test.txt")` 
