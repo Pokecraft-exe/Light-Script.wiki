@@ -94,7 +94,8 @@ lstype(%convert%) # print the LS type of the parameters
 ## Operators
 
 ```python
-%i% = 2%i% **= 2 # 2 power 2 = 4
+%i% = 2
+%i% **= 2 # 2 power 2 = 4
 %i% *= 2 # 4 * 2 = 8
 %i% += 2 # 8 + 2 = 10
 %i% -= 2 # 10 - 2 = 8
