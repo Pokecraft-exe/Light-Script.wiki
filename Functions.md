@@ -25,7 +25,7 @@ end def
 
 # Parameters
 
-- Return() and print() are some functions that takes arguments or parameters.
+- Return() and print() are some functions that takes "arguments" or "parameters". (parameters and arguments refers at the same thing)
 - Return() is a function that will say to the program that the currently called function needs to return a value.
 - Unlike python, return() is a function, not a keyword.
 - To make a function with parameters, you need to put the name of the variable inside the parenthesis like this :
